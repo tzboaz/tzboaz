@@ -4,7 +4,7 @@
 
 B.Sc. in Electrical and Electronics Engineering from Lev Academic Center (Jerusalem), specializing in VLSI. GPA 94, Dean's List.
 
-My experience is academic, gained through coursework and my final project, in digital design, FPGA-based system development and PCB design. In the final project I took a design from VHDL modules and testbenches through synthesis to custom boards that I laid out, soldered and debugged in the lab.
+My academic experience covers digital design, FPGA-based system development and PCB design. I have taken designs from VHDL modules and testbenches through synthesis to custom boards that I laid out, soldered and debugged in the lab.
 
 ### 🛠️ Technical skills
 
