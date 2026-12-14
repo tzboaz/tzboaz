@@ -16,7 +16,7 @@ My experience covers digital design, FPGA-based system development and PCB desig
 ### 📂 Projects
 
 **[Multi-Layer Z](https://github.com/tzboaz/final-project)** is my B.Sc. final project: a medical system for non-invasive measurement and characterization of multi-layer materials.
-- FPGA-based system integrating a DAC (AD9742) and an ADC (AD8284), with attention to timing constraints, synchronization and system-level integration
+- FPGA-based system integrating a DAC and an ADC, with attention to timing constraints, synchronization and system-level integration
 - VHDL modules with SPI configuration of the converters, BRAM sample capture and a UART link to MATLAB processing
 - Component selection, schematics and PCB layout in KiCad, preparation for manufacturing and hand soldering
 - Verification through simulation, testbenches, synthesis and logic-analyzer measurements
